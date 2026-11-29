@@ -1,18 +1,17 @@
 {
-  "name": "hospital.node.js.express.mongo",
+  "name": "hospital-management-system",
   "version": "1.0.0",
-  "description": "nodejs.Express.MongoDbProject",
+  "description": "Hospital Management System using Node.js, Express.js, and MongoDB",
   "main": "app.js",
-  "directories": {
-    "test": "tests"
-  },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon app.js"
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "author": "MayarAmein",
-  "license": "ISC",
+  "author": "",
+  "license": "MIT",
   "dependencies": {
+    "dotenv": "^16.3.1",
     "express": "^4.18.2",
     "mongoose": "^7.2.2"
   },
